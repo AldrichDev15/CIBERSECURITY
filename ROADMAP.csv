@@ -1,0 +1,9 @@
+week,focus,resources,links
+1,Apprentice - Fundamentals,DVWA; bWAPP; Juice Shop (basic); Root-Me (Web easy),https://github.com/digininja/DVWA; https://www.itsecgames.com/; https://owasp.org/www-project-juice-shop/; https://www.root-me.org/en/Challenges/
+2,Apprentice - Continued,WebGoat; Juice Shop CTF; DVWA advanced,https://owasp.org/www-project-webgoat/; https://github.com/juice-shop/juice-shop-ctf; https://github.com/digininja/DVWA
+3,Practitioner - APIs & Access Control,TryHackMe API Pentesting; Root-Me (IDOR/Access Control); PayloadsAllTheThings,https://tryhackme.com/room/apipentest; https://www.root-me.org/en/Challenges/; https://github.com/swisskyrepo/PayloadsAllTheThings
+4,Practitioner - Auth & Uploads,TryHackMe Broken Authentication; bWAPP file upload; PentesterLab exercises,https://tryhackme.com/room/brokenauthentication; https://www.itsecgames.com/; https://pentesterlab.com/
+5,Practitioner -> Advanced Web,VulnHub DC-Series; Web Security Dojo; Root-Me (SSRF/SSTI),https://www.vulnhub.com/series/; https://github.com/smnorris/web-security-dojo; https://www.root-me.org/en/Challenges/
+6,Expert - Binary & Exploit Dev,Exploit Education (Protostar/Fusion); pwn.college; Exploit-Exercises,https://exploit.education/; https://pwn.college/; https://exploit.education/downloads/
+7,Expert - Chaining & Realistic VMs,VulnHub Mr.Robot; HTB medium machines; OWASP BWA,https://www.vulnhub.com/entry/mr-robot-1%2C151/; https://www.hackthebox.com/; https://sourceforge.net/projects/owaspbwa/
+8,Expert - AD & Red Teaming,TryHackMe Attacktive Directory; HTB Pro Labs; PentesterLab Bootcamp,https://tryhackme.com/room/attacktivedirectory; https://www.hackthebox.com/; https://pentesterlab.com/bootcamp

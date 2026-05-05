@@ -1,0 +1,37 @@
+name,level,link,type,cost,note
+Damn Vulnerable Web Application (DVWA),Basic,https://github.com/digininja/DVWA,web app,Free,Classic vulnerable PHP app for XSS/SQLi/LFI/CSRF
+bWAPP (Buggy Web Application),Basic,https://www.itsecgames.com/,web app,Free,"100+ vulnerabilities, good for varied practice"
+OWASP Juice Shop,Basic,https://owasp.org/www-project-juice-shop/,web app/CTF,Free,Modern app covering OWASP Top Ten and APIs
+OWASP Juice Shop CTF,All,https://github.com/juice-shop/juice-shop-ctf,ctf,Free,CTF wrapper and challenges for Juice Shop
+OWASP WebGoat,Basic/Intermediate,https://owasp.org/www-project-webgoat/,web app,Free,Didactic labs for many web vulnerabilities
+OWASP Broken Web Applications (BWA) Project,Intermediate/Advanced,https://sourceforge.net/projects/owaspbwa/,vm bundle,Free,Collection of vulnerable apps for chaining
+OWASP Web Security Dojo,Intermediate,https://github.com/OWASP/OWASP-WebGoat-Docker,vm bundle,Free,Bundle/VM with many vulnerable apps
+Root-Me (Web challenges),All,https://www.root-me.org/en/Challenges/,platform,Free,500+ challenges across many web categories
+VulnHub (boot2root VMs),All,https://www.vulnhub.com/,vm repo,Free,"Downloadable vulnerable VMs (Kioptrix, Mr Robot, etc.)"
+VulnHub Mr. Robot VM example,Advanced,https://www.vulnhub.com/entry/mr-robot-1%2C151/,vm,Free,"Example of an advanced, multi-step VM"
+Metasploitable 2,Basic/Intermediate,https://sourceforge.net/projects/metasploitable/,vm,Free,Classic vulnerable VM for network/web exploitation
+PentesterLab,Intermediate/Advanced,https://pentesterlab.com/,labs,Paid/Some Free,"Guided web labs and badges, high quality"
+PentesterLab Bootcamp / Live,Intermediate/Advanced,https://pentesterlab.com/bootcamp,training,Paid,Instructor-led deep dives (paid)
+"Exploit Education (Protostar, Fusion)",Advanced,https://exploit.education/,binary labs,Free,"Binary exploitation (Protostar, Fusion, etc.)"
+Exploit-Exercises (downloads),Advanced,https://exploit.education/downloads/,vm/labs,Free,VMs and challenges for exploit dev
+Vulhub (CVE-based Docker envs),Intermediate/Advanced,https://vulhub.org/,docker labs,Free,Docker setups for specific CVEs
+pwn.college,Advanced,https://pwn.college/,binary/ctf,Free,Structured binary/pwn curriculum
+PayloadsAllTheThings (repo),All,https://github.com/swisskyrepo/PayloadsAllTheThings,repo,Free,"Collection of payloads and techniques (SSTI, JWT, etc.)"
+Swagger / Vulnerable OpenAPI Examples (GitHub),All,https://github.com/search?q=vulnerable+swagger,repo search,Free,Examples and vulnerable swagger specs to practice API enumeration
+Vulnerable Docker / Awesome vulnerable apps (GitHub),All,https://github.com/topics/vulnerable-app,repo search,Free,Many small vulnerable apps and Docker setups
+CTFlearn,Basic/Intermediate,https://ctflearn.com/,ctf platform,Free,"Community CTFs, filterable by category"
+picoCTF,Basic/Intermediate,https://picoctf.org/,ctf platform,Free,Beginner-friendly CTFs run by Carnegie Mellon
+Hack The Box (machines & Academy),Intermediate/Advanced,https://www.hackthebox.com/,platform,Paid/Some Free,Realistic machines and Academy training
+HTB Machines Index (community),Intermediate/Advanced,https://htbmachines.github.io/,index,Free,Community index to explore HTB machines
+TryHackMe (rooms & learning paths),Basic/Intermediate,https://tryhackme.com/,platform,Paid/Some Free,Guided rooms and learning paths
+TryHackMe API Pentesting room,Intermediate,https://tryhackme.com/room/apipentest,room,Paid/Some Free,API-focused hands-on lab
+TryHackMe SSTI room,Intermediate,https://tryhackme.com/room/ssti,room,Paid/Some Free,SSTI practice
+TryHackMe Attacktive Directory (AD),Advanced,https://tryhackme.com/room/attacktivedirectory,room,Paid/Some Free,Active Directory attack path labs
+Exploit-DB (search exploits),All,https://www.exploit-db.com/,exploit db,Free,Searchable database of public exploits and PoCs
+OWASP Juice Shop demo,All,https://juice-shop.github.io/juice-shop/,docs/demo,Free,Documentation and demo site
+Samurai Web Testing Framework,Intermediate,https://samurai.inguardians.com/,distro,Free,Linux distro for web testing (older but useful)
+Web Security Dojo (GitHub),Intermediate,https://github.com/smnorris/web-security-dojo,vm repo,Free,Another VM with multiple vulnerable apps
+HackDesign / Web Hacking Dojo resources (community guides),All,https://github.com/nahamsec/Tools/blob/master/README.md,guide repo,Free,Lists of tools and community guides
+Guide / Payload collections by PortSwigger (docs),All,https://portswigger.net/web-security,docs,Free,PortSwigger reference docs and labs (for reference)
+VulnHub series index,All,https://www.vulnhub.com/series/,index,Free,Series of related VMs
+Awesome Vulnerable Web Applications (GitHub list),All,https://github.com/enaqx/awesome-pentest,list,Free,Curated lists of pentesting resources
